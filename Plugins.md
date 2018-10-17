@@ -16,3 +16,4 @@ You can add your own plugin here by editing this page. Try to keep it alphabetic
 - [base64](https://github.com/cushJS/cush-plugin-base64) convert assets into base64
 - [butternut](https://github.com/cushJS/cush-plugin-butternut) alternative JS minifier
 - [csso](https://github.com/cushJS/cush-plugin-csso) minify CSS assets
+- [terser](https://github.com/cushJS/cush-plugin-terser) minify ES2015 modules
